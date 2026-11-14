@@ -78,6 +78,17 @@ pkgs.writeShellScriptBin name ''
     --ro-bind ${pkgs.gawk}/bin/gawk /bin/awk \
     --ro-bind ${pkgs.unzip}/bin/unzip /bin/unzip \
     --ro-bind ${pkgs.libxml2.bin}/bin/xmllint /bin/xmllint \
+    --ro-bind ${pkgs.poppler-utils}/bin/pdftotext /bin/pdftotext \
+    --ro-bind ${pkgs.poppler-utils}/bin/pdfinfo /bin/pdfinfo \
+    --ro-bind ${pkgs.poppler-utils}/bin/pdftoppm /bin/pdftoppm \
+    --ro-bind ${pkgs.poppler-utils}/bin/pdftocairo /bin/pdftocairo \
+    --ro-bind ${pkgs.poppler-utils}/bin/pdfimages /bin/pdfimages \
+    --ro-bind ${pkgs.poppler-utils}/bin/pdffonts /bin/pdffonts \
+    --ro-bind ${pkgs.poppler-utils}/bin/pdftohtml /bin/pdftohtml \
+    --ro-bind ${pkgs.poppler-utils}/bin/pdfseparate /bin/pdfseparate \
+    --ro-bind ${pkgs.poppler-utils}/bin/pdfunite /bin/pdfunite \
+    --ro-bind ${pkgs.poppler-utils}/bin/pdfattach /bin/pdfattach \
+    --ro-bind ${pkgs.poppler-utils}/bin/pdfdetach /bin/pdfdetach \
     --bind "$WORKDIR" /work \
     --bind "$PERSISTENT_CONFIG_DIR" /home/sandboxuser \
     --chdir /work \
